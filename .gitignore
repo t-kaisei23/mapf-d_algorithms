@@ -1,7 +1,10 @@
 target/
 __pycache__/
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+python/.venv/
 *.pyc
 results/*
 !results/.gitkeep
-

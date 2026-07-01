@@ -7,6 +7,8 @@ name = "mapfd"
 version = "0.1.0"
 description = "Thin Python runner for the mapfd Rust CLI"
 requires-python = ">=3.12"
+readme = "README.md"
+dependencies = []
 
 [tool.setuptools]
 package-dir = {"" = "."}
@@ -14,4 +16,10 @@ package-dir = {"" = "."}
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["mapfd*"]
+
+[dependency-groups]
+dev = []
+
+[tool.uv]
+package = true
 

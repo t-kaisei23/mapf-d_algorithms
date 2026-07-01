@@ -6,6 +6,11 @@ Shared MAPF/MAPD research repository with:
 - `Rust CLI` for scenario execution
 - `Python runner` for experiment orchestration
 
+## ready to start
+In this repository, you strongly recommended "mapf-visualizer" by KeisuKe Okumura.
+Here is a link of repository, you should clone it and test in your local env.
+
+https://github.com/Kei18/mapf-visualizer.git
 ## Quick start
 
 ```bash
@@ -19,4 +24,4 @@ The CLI writes:
 
 - `trajectory.txt`: mapf-visualizer compatible output
 - `result.json`: machine-readable metadata
-- `map.map`: the map used for the run, copied or materialized for easy visualizer handoff
+- `stage.map`: the map used for the run, copied or materialized for easy visualizer handoff
