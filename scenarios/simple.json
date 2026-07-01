@@ -1,0 +1,22 @@
+{
+  "map": {
+    "kind": "file",
+    "path": "../assets/simple.map"
+  },
+  "agents": [
+    {
+      "id": "a0",
+      "start": { "x": 0, "y": 0 },
+      "goal": { "x": 4, "y": 0 }
+    },
+    {
+      "id": "a1",
+      "start": { "x": 4, "y": 4 },
+      "goal": { "x": 0, "y": 4 }
+    }
+  ],
+  "metadata": {
+    "name": "simple_demo"
+  }
+}
+

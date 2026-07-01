@@ -1,0 +1,52 @@
+{
+  "map": {
+    "kind": "file",
+    "path": "../assets/grid_10x10_8agents.map"
+  },
+  "agents": [
+    {
+      "id": "a0",
+      "start": { "x": 0, "y": 0 },
+      "goal": { "x": 9, "y": 0 }
+    },
+    {
+      "id": "a1",
+      "start": { "x": 9, "y": 1 },
+      "goal": { "x": 0, "y": 9 }
+    },
+    {
+      "id": "a2",
+      "start": { "x": 0, "y": 2 },
+      "goal": { "x": 9, "y": 2 }
+    },
+    {
+      "id": "a3",
+      "start": { "x": 9, "y": 3 },
+      "goal": { "x": 0, "y": 3 }
+    },
+    {
+      "id": "a4",
+      "start": { "x": 0, "y": 4 },
+      "goal": { "x": 9, "y": 4 }
+    },
+    {
+      "id": "a5",
+      "start": { "x": 9, "y": 5 },
+      "goal": { "x": 0, "y": 5 }
+    },
+    {
+      "id": "a6",
+      "start": { "x": 0, "y": 6 },
+      "goal": { "x": 9, "y": 6 }
+    },
+    {
+      "id": "a7",
+      "start": { "x": 9, "y": 7 },
+      "goal": { "x": 0, "y": 7 }
+    }
+  ],
+  "metadata": {
+    "name": "grid_10x10_8agents",
+    "notes": "10x10 map with 10 blocked cells and 8 agents"
+  }
+}

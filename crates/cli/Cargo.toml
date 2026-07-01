@@ -1,0 +1,13 @@
+[package]
+name = "mapfd-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+mapfd-core = { path = "../core" }
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
