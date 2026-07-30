@@ -173,6 +173,7 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "mapfd-core",
+ "serde",
  "serde_json",
  "tempfile",
 ]

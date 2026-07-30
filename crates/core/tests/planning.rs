@@ -1,5 +1,6 @@
-use mapfd_core::traits::MapfSolver;
-use mapfd_core::{AgentSpec, GridMap, Position, PrioritizedPlanningSolver, Scenario};
+use mapfd_core::{
+    GridMap, MapfAgentSpec, MapfScenario, MapfSolver, Position, PrioritizedPlanningSolver,
+};
 
 fn inline_map(rows: &[&str]) -> GridMap {
     GridMap::from_rows(
@@ -12,15 +13,15 @@ fn inline_map(rows: &[&str]) -> GridMap {
 
 #[test]
 fn solves_corridor_swap_case() {
-    let scenario = Scenario {
+    let scenario = MapfScenario {
         map: inline_map(&["...", "..."]),
         agents: vec![
-            AgentSpec {
+            MapfAgentSpec {
                 id: "a0".to_owned(),
                 start: Position { x: 0, y: 0 },
                 goal: Position { x: 2, y: 0 },
             },
-            AgentSpec {
+            MapfAgentSpec {
                 id: "a1".to_owned(),
                 start: Position { x: 2, y: 0 },
                 goal: Position { x: 0, y: 0 },
@@ -46,9 +47,9 @@ fn solves_corridor_swap_case() {
 
 #[test]
 fn rejects_blocked_goal() {
-    let scenario = Scenario {
+    let scenario = MapfScenario {
         map: inline_map(&["...", ".@.", "..."]),
-        agents: vec![AgentSpec {
+        agents: vec![MapfAgentSpec {
             id: "a0".to_owned(),
             start: Position { x: 0, y: 0 },
             goal: Position { x: 1, y: 1 },

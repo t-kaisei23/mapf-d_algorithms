@@ -6,5 +6,7 @@ __pycache__/
 .venv/
 python/.venv/
 *.pyc
+*.egg-info/
 results/*
 !results/.gitkeep
+memo/

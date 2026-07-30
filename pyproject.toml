@@ -11,10 +11,10 @@ readme = "README.md"
 dependencies = []
 
 [tool.setuptools]
-package-dir = {"" = "."}
+package-dir = {"" = "python"}
 
 [tool.setuptools.packages.find]
-where = ["."]
+where = ["python"]
 include = ["mapfd*"]
 
 [dependency-groups]
@@ -22,4 +22,3 @@ dev = []
 
 [tool.uv]
 package = true
-

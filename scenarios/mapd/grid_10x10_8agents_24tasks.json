@@ -1,0 +1,810 @@
+{
+  "map": {
+    "kind": "file",
+    "path": "../../assets/grid_10x10_8agents.map"
+  },
+  "agents": [
+    {
+      "id": "a0",
+      "start": {
+        "x": 0,
+        "y": 0
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a1",
+      "start": {
+        "x": 9,
+        "y": 1
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a2",
+      "start": {
+        "x": 0,
+        "y": 2
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a3",
+      "start": {
+        "x": 9,
+        "y": 3
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a4",
+      "start": {
+        "x": 0,
+        "y": 4
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a5",
+      "start": {
+        "x": 9,
+        "y": 5
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a6",
+      "start": {
+        "x": 0,
+        "y": 6
+      },
+      "capacity": 1
+    },
+    {
+      "id": "a7",
+      "start": {
+        "x": 9,
+        "y": 7
+      },
+      "capacity": 1
+    }
+  ],
+  "task_source": {
+    "kind": "scheduled",
+    "tasks": [
+      {
+        "id": "t000",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 9,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t001",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 0,
+                "y": 7
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 4,
+                "y": 3
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t002",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t003",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 2,
+                "y": 3
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t004",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 1
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t005",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 6,
+                "y": 5
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 0,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t006",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 9,
+                "y": 4
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 4
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t007",
+        "released_at": 0,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 4
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 7
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t008",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 7,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 5
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t009",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 2
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 5,
+                "y": 4
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t010",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 4,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 5,
+                "y": 3
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t011",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 4,
+                "y": 2
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 3
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t012",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 9,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t013",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 4,
+                "y": 5
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t014",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 6,
+                "y": 1
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 0,
+                "y": 1
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t015",
+        "released_at": 10,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 5,
+                "y": 7
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 5
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t016",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 7,
+                "y": 2
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 7,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t017",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 2,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 3
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t018",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 4
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 8,
+                "y": 7
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t019",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 5,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 1,
+                "y": 0
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t020",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 0,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 3,
+                "y": 1
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t021",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 5,
+                "y": 0
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 2,
+                "y": 9
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t022",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 4,
+                "y": 6
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 2,
+                "y": 2
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "t023",
+        "released_at": 20,
+        "stages": [
+          {
+            "operation": "pickup",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 0,
+                "y": 5
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          },
+          {
+            "operation": "delivery",
+            "target": {
+              "kind": "fixed",
+              "position": {
+                "x": 7,
+                "y": 8
+              }
+            },
+            "service_time": 0,
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "max_time": 1000,
+  "metadata": {
+    "name": "grid_10x10_8agents_mapd_24tasks",
+    "generator": {
+      "base_scenario": "../grid_10x10_8agents.json",
+      "seed": 42,
+      "tasks_per_agent": 3,
+      "wave_interval": 10,
+      "agent_count": 8,
+      "task_count": 24,
+      "unique_task_endpoints": true
+    }
+  }
+}
